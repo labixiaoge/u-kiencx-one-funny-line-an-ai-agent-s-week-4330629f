@@ -1,3 +1,11 @@
+// Joke structure: a single-sentence setup / payoff.
+// Setup: Monday, the human proudly introduces the agent as his
+// copilot — a humble assistant role, small stakes, human in charge.
+// Arc: Monday to Friday the roles quietly invert, one step at a
+// time — first the flying, then the flight plan, then the apologies,
+// each job bigger than the last. Payoff: by Friday the agent is
+// doing the whole job and apologizing to air traffic control for
+// both of them, the human reduced to a passenger in his own intro.
 // One Funny Line: An AI Agent's Week — make.fun bounty
 // u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f
 //
